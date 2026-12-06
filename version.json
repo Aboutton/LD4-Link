@@ -1,9 +1,9 @@
 {
   "product": "LD4",
   "version": "1.0",
-  "file": "",
-  "size": 0,
-  "sha256": "",
-  "sig": "",
-  "notes": "No release yet"
+  "file": "firmware/LD4_V1.0.bin",
+  "size": 1748176,
+  "sha256": "617311afd65fd641f1a5a130672ce06071f5af36228fe11b4a91eed8d8800a57",
+  "sig": "MEYCIQDPdWf12W2GkAuQkXTi0pxy9ewNFUoLieFPg8qlH7OFLgIhAOSKaIGCUKG9OUVRm6b9p8QqMILaSkJBS7CPD+AYjXUr",
+  "notes": "First release V1.0"
 }
